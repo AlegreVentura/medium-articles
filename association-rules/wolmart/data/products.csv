@@ -1,0 +1,17 @@
+product,name_in_tickets,category,price,margin,refrigerated
+Coffee,Café,Pantry,120,30,False
+Sugar,Azúcar,Pantry,35,6,False
+Milk,Leche,Dairy and eggs,28,4,True
+Cereal,Cereal,Pantry,65,18,False
+Sweet bread,Pan dulce,Bakery and tortillas,45,16,False
+Eggs,Huevo,Dairy and eggs,55,7,False
+Tortillas,Tortillas,Bakery and tortillas,22,4,False
+Steak,Carne para asar,Meat,220,45,True
+Charcoal,Carbón,Household,80,28,False
+Beer,Cerveza,Drinks,150,38,True
+Soda,Refresco,Drinks,40,12,True
+Tortilla chips,Totopos,Snacks,38,15,False
+Limes,Limón,Produce,30,10,False
+Diapers,Pañales,Baby,280,50,False
+Baby wipes,Toallitas húmedas,Baby,55,20,False
+Detergent,Detergente,Cleaning,90,22,False
