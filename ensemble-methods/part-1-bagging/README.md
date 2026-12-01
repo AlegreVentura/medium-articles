@@ -10,6 +10,7 @@ Code and data for the article [Ensemble Methods, Part 1: Bagging and Random Fore
 - `data/moons_train.csv` has 260 points of a two-class problem, used to train the models in the decision boundary comparison.
 - `data/moons_test.csv` has 4,000 new points from the same distribution, used to evaluate them.
 - `figures/` contains all the figures in the article.
+- `class_slides_es.pdf` has the slides, in Spanish, of my data mining class on ensemble methods. They cover bagging, boosting and stacking.
 
 ## How to run it
 
