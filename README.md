@@ -8,6 +8,10 @@ Code, data and figures for my articles on Medium. Each article has its own folde
 - Part 2: [Boosting, from AdaBoost to XGBoost](https://medium.com/@319257836/ensemble-methods-part-2-boosting-from-adaboost-to-xgboost-c08c1e897ac2), with code in [ensemble-methods/part-2-boosting](ensemble-methods/part-2-boosting)
 - Part 3: [Voting and stacking](https://medium.com/@319257836/ensemble-methods-part-3-voting-and-stacking-3abff3e20f94), with code in [ensemble-methods/part-3-stacking](ensemble-methods/part-3-stacking)
 
+## Interpretability
+
+- [SHAP and LIME: checking what your model is really learning](https://medium.com/@319257836/shap-and-lime-checking-what-your-model-is-really-learning-dd2a5d2e709d), with code in [interpretability/shap-and-lime](interpretability/shap-and-lime)
+
 ## Setup
 
 ```bash

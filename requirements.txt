@@ -5,4 +5,6 @@ scikit-learn>=1.7
 xgboost>=2.0
 lightgbm>=4.0
 catboost>=1.2
+shap>=0.54
+lime>=0.2.0.1
 jupyter
