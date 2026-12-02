@@ -4,9 +4,9 @@ Code, data and figures for my articles on Medium. Each article has its own folde
 
 ## Ensemble methods series
 
-- Part 1: [Bagging and Random Forests](https://medium.com/@319257836/ensemble-methods-part-1-bagging-and-random-forests-d44cb6bd019c), with code in [ensemble-methods/part-1-bagging](ensemble-methods/part-1-bagging)
+- Part 1: [Bagging and random forests](https://medium.com/@319257836/ensemble-methods-part-1-bagging-and-random-forests-d44cb6bd019c), with code in [ensemble-methods/part-1-bagging](ensemble-methods/part-1-bagging)
 - Part 2: [Boosting, from AdaBoost to XGBoost](https://medium.com/@319257836/ensemble-methods-part-2-boosting-from-adaboost-to-xgboost-c08c1e897ac2), with code in [ensemble-methods/part-2-boosting](ensemble-methods/part-2-boosting)
-- Part 3: Stacking (coming soon)
+- Part 3: [Voting and stacking](https://medium.com/@319257836/ensemble-methods-part-3-voting-and-stacking-3abff3e20f94), with code in [ensemble-methods/part-3-stacking](ensemble-methods/part-3-stacking)
 
 ## Setup
 
