@@ -1,4 +1,21 @@
-# Ensemble Methods, Part 3: Voting and Stacking
+<div align="center">
+
+<img src="figures/fig01_cover.png" alt="A team of analysts whose screens feed one five-star rating" width="100%"/>
+
+<h1>Ensemble methods, part 3: Voting and stacking</h1>
+
+<p><em>How votes, out-of-fold predictions and a final model combine different kinds of models into one</em></p>
+
+<p>
+  <a href="https://medium.com/@319257836/ensemble-methods-part-3-voting-and-stacking-3abff3e20f94"><img src="https://img.shields.io/badge/read_on-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Read on Medium"/></a>
+  <a href="stacking.ipynb"><img src="https://img.shields.io/badge/notebook-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter notebook"/></a>
+  <img src="https://img.shields.io/badge/made_with-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="made with scikit-learn"/>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MIT-3DA639?style=flat-square" alt="MIT license"/></a>
+</p>
+
+<p><b>Ensemble methods series:</b> <a href="../part-1-bagging">Part 1</a> · <a href="../part-2-boosting">Part 2</a> · Part 3</p>
+
+</div>
 
 Code and data for the article [Ensemble methods, part 3: Voting and stacking](https://medium.com/@319257836/ensemble-methods-part-3-voting-and-stacking-3abff3e20f94).
 

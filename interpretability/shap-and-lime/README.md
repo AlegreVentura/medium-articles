@@ -1,4 +1,19 @@
-# SHAP and LIME: checking what your model is really learning
+<div align="center">
+
+<img src="figures/fig01_cover.png" alt="A husky looks at a photo of itself on a laptop, in the snow" width="100%"/>
+
+<h1>SHAP and LIME: checking what your model is really learning</h1>
+
+<p><em>How Shapley values and local straight lines explain one prediction, and what they found in a salary model trained without the sex column</em></p>
+
+<p>
+  <a href="https://medium.com/@319257836/shap-and-lime-checking-what-your-model-is-really-learning-dd2a5d2e709d"><img src="https://img.shields.io/badge/read_on-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Read on Medium"/></a>
+  <a href="shap_and_lime.ipynb"><img src="https://img.shields.io/badge/notebook-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter notebook"/></a>
+  <img src="https://img.shields.io/badge/made_with-SHAP%2C_LIME-2B2118?style=flat-square" alt="made with SHAP, LIME"/>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MIT-3DA639?style=flat-square" alt="MIT license"/></a>
+</p>
+
+</div>
 
 Code and data for the article [SHAP and LIME: checking what your model is really learning](https://medium.com/@319257836/shap-and-lime-checking-what-your-model-is-really-learning-dd2a5d2e709d).
 

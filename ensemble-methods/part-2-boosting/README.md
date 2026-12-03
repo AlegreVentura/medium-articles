@@ -1,4 +1,21 @@
-# Ensemble Methods, Part 2: Boosting, from AdaBoost to XGBoost
+<div align="center">
+
+<img src="figures/fig01_cover.png" alt="Two researchers watch a computer find a face in a street photo" width="100%"/>
+
+<h1>Ensemble methods, part 2: Boosting, from AdaBoost to XGBoost</h1>
+
+<p><em>How sample weights, residuals and learning rates turn a sequence of weak trees into a strong model</em></p>
+
+<p>
+  <a href="https://medium.com/@319257836/ensemble-methods-part-2-boosting-from-adaboost-to-xgboost-c08c1e897ac2"><img src="https://img.shields.io/badge/read_on-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Read on Medium"/></a>
+  <a href="boosting.ipynb"><img src="https://img.shields.io/badge/notebook-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter notebook"/></a>
+  <img src="https://img.shields.io/badge/made_with-scikit--learn%2C_XGBoost%2C_LightGBM%2C_CatBoost-2E5BFF?style=flat-square" alt="made with scikit-learn, XGBoost, LightGBM, CatBoost"/>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MIT-3DA639?style=flat-square" alt="MIT license"/></a>
+</p>
+
+<p><b>Ensemble methods series:</b> <a href="../part-1-bagging">Part 1</a> · Part 2 · <a href="../part-3-stacking">Part 3</a></p>
+
+</div>
 
 Code and data for the article [Ensemble methods, part 2: Boosting, from AdaBoost to XGBoost](https://medium.com/@319257836/ensemble-methods-part-2-boosting-from-adaboost-to-xgboost-c08c1e897ac2).
 

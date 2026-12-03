@@ -1,6 +1,23 @@
-# Ensemble Methods, Part 1: Bagging and Random Forests
+<div align="center">
 
-Code and data for the article [Ensemble Methods, Part 1: Bagging and Random Forests](https://medium.com/@319257836/ensemble-methods-part-1-bagging-and-random-forests-d44cb6bd019c).
+<img src="figures/fig01_hero.png" alt="A crowd at a country fair guesses the weight of an ox" width="100%"/>
+
+<h1>Ensemble methods, part 1: Bagging and random forests</h1>
+
+<p><em>How bootstrap samples, out-of-bag error and random forests turn unstable models into stable ones</em></p>
+
+<p>
+  <a href="https://medium.com/@319257836/ensemble-methods-part-1-bagging-and-random-forests-d44cb6bd019c"><img src="https://img.shields.io/badge/read_on-Medium-000000?style=flat-square&logo=medium&logoColor=white" alt="Read on Medium"/></a>
+  <a href="bagging.ipynb"><img src="https://img.shields.io/badge/notebook-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter notebook"/></a>
+  <img src="https://img.shields.io/badge/made_with-scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="made with scikit-learn"/>
+  <a href="../../LICENSE"><img src="https://img.shields.io/badge/license-MIT-3DA639?style=flat-square" alt="MIT license"/></a>
+</p>
+
+<p><b>Ensemble methods series:</b> Part 1 · <a href="../part-2-boosting">Part 2</a> · <a href="../part-3-stacking">Part 3</a></p>
+
+</div>
+
+Code and data for the article [Ensemble methods, part 1: Bagging and random forests](https://medium.com/@319257836/ensemble-methods-part-1-bagging-and-random-forests-d44cb6bd019c).
 
 ## Contents
 
