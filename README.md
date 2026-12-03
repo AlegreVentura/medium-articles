@@ -12,6 +12,10 @@ Code, data and figures for my articles on Medium. Each article has its own folde
 
 - [SHAP and LIME: checking what your model is really learning](https://medium.com/@319257836/shap-and-lime-checking-what-your-model-is-really-learning-dd2a5d2e709d), with code in [interpretability/shap-and-lime](interpretability/shap-and-lime)
 
+## Association rules
+
+- [Association rules: from shopping baskets to business decisions](https://medium.com/p/a02b2291e759), with code in [association-rules](association-rules) and the Wolmart game in [association-rules/wolmart](association-rules/wolmart)
+
 ## Setup
 
 ```bash

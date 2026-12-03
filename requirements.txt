@@ -7,4 +7,5 @@ lightgbm>=4.0
 catboost>=1.2
 shap>=0.54
 lime>=0.2.0.1
+mlxtend>=0.25
 jupyter
